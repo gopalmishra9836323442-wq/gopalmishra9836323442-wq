@@ -1,16 +1,34 @@
-## Hi there 👋
+# 👋 Hi, I'm a Web Developer!
 
-<!--
-**gopalmishra9836323442-wq/gopalmishra9836323442-wq** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Welcome to my GitHub Profile!
 
-Here are some ideas to get you started:
+## 🚀 My Featured Project
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Student PDF Tool Box
+
+I developed **Student PDF Tool Box**, an all-in-one online platform designed to help students and users with useful digital tools.
+
+🌐 **Live Website:** https://student-pdf-tool-box.vercel.app/
+
+### ✨ Key Features
+
+- 📄 PDF Tools – Merge, Split and Compress PDFs
+- 🖼️ Image Tools – Image conversion and compression
+- 🧮 Calculators – Useful mathematical calculations
+- 💪 Fitness Tools – Fitness-related calculations and health utilities
+- 🤖 SATHI AI – AI-powered study assistant
+- 👤 User Login and Dashboard
+
+### 🛠️ Technologies Used
+
+- HTML
+- CSS
+- JavaScript
+- Node.js
+- PostgreSQL
+
+### 🎯 About This Project
+
+My goal is to bring PDF utilities, image tools, calculators, fitness utilities and AI-powered study assistance together in one easy-to-use platform.
+
+Thanks for visiting my profile! 😊
